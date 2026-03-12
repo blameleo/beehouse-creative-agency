@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --brand-black: #090909;
+  --brand-yellow: #c8a43a;
+  --brand-yellow-soft: #f6eed0;
+  --background: #fcfcfa;
+  --foreground: var(--brand-black);
+  --card: #ffffff;
+  --card-foreground: var(--brand-black);
+  --popover: #ffffff;
+  --popover-foreground: var(--brand-black);
+  --panel: #ffffff;
+  --panel-subtle: #f7f6f1;
+  --panel-accent: #fcf7e3;
+  --primary: var(--brand-black);
+  --primary-foreground: #f7f7f3;
+  --secondary: #f5f4ef;
+  --secondary-foreground: var(--brand-black);
+  --muted: #f6f5f0;
+  --muted-foreground: rgba(9, 9, 9, 0.68);
+  --accent: var(--brand-yellow-soft);
+  --accent-foreground: var(--brand-black);
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: rgba(9, 9, 9, 0.08);
+  --input: rgba(9, 9, 9, 0.08);
+  --ring: rgba(200, 164, 58, 0.28);
+  --radius: 0.65rem;
+  --shadow-sm: 0 4px 12px rgba(9, 9, 9, 0.03);
+  --shadow-md: 0 10px 24px rgba(9, 9, 9, 0.05);
+}
+
+@theme inline {
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+
+  --color-brand-black: var(--brand-black);
+  --color-brand-yellow: var(--brand-yellow);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-panel: var(--panel);
+  --color-panel-subtle: var(--panel-subtle);
+  --color-panel-accent: var(--panel-accent);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 0.5rem);
+  --radius-md: calc(var(--radius) - 0.25rem);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 0.5rem);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fefefa 0%, #fbfaf6 100%);
+  color: var(--foreground);
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--brand-yellow);
+  z-index: 40;
+}
+
+.ds-grid {
+  background-image:
+    linear-gradient(to right, rgba(9, 9, 9, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 9, 9, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+::selection {
+  background: rgba(9, 9, 9, 0.18);
+  color: var(--foreground);
+}

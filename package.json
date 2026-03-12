@@ -1,0 +1,17 @@
+{
+  "name": "beehouse",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:up": "bash ./scripts/dev-up.sh",
+    "dev:down": "bash ./scripts/dev-down.sh",
+    "dev:web": "npm --workspace @beehouse/web run dev",
+    "build:web": "npm --workspace @beehouse/web run build",
+    "dev:api": "npm --workspace @beehouse/api run start:dev",
+    "build:api": "npm --workspace @beehouse/api run build",
+    "prisma:generate": "npm --workspace @beehouse/database run prisma:generate"
+  }
+}
